@@ -1,0 +1,26 @@
+<audio id="weddingMusic" loop preload="auto">
+    <source src="C:\Users\saran\Downloads\Aaj Sajeya (Lyrics) Alaya F Goldie Sohel Trending Wedding Song 2021.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const music = document.getElementById("weddingMusic");
+
+    music.volume = 0.5;
+
+    // Try automatic playback
+    music.play().catch(() => {
+        // Browsers may block autoplay with sound.
+        // Start music after the visitor's first interaction.
+        const startMusic = () => {
+            music.play().catch(() => {});
+            document.removeEventListener("click", startMusic);
+            document.removeEventListener("touchstart", startMusic);
+        };
+
+        document.addEventListener("click", startMusic);
+        document.addEventListener("touchstart", startMusic);
+    });
+});
+</script>

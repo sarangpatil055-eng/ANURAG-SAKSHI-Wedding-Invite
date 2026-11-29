@@ -1,0 +1,609 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="parchmentBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f1e3" />
+      <stop offset="50%" stop-color="#f2eedf" />
+      <stop offset="100%" stop-color="#e8e3cf" />
+    </linearGradient>
+
+    
+    <radialGradient id="vignette" cx="50%" cy="45%" r="65%">
+      <stop offset="65%" stop-color="#f4f0e1" stop-opacity="0" />
+      <stop offset="100%" stop-color="#c9c3ab" stop-opacity="0.45" />
+    </radialGradient>
+
+    
+    <filter id="watercolorBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7" />
+    </filter>
+    <filter id="softBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+
+    
+    <linearGradient id="domeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dfd9c3" />
+      <stop offset="35%" stop-color="#f4f0e4" />
+      <stop offset="70%" stop-color="#e5dfc8" />
+      <stop offset="100%" stop-color="#c5be9f" />
+    </linearGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d678" />
+      <stop offset="50%" stop-color="#c79b2c" />
+      <stop offset="100%" stop-color="#8b6612" />
+    </linearGradient>
+
+    <linearGradient id="pillarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d5ceb5" />
+      <stop offset="50%" stop-color="#f2eee1" />
+      <stop offset="100%" stop-color="#bfb79b" />
+    </linearGradient>
+
+    
+    <linearGradient id="lehengaRed" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#e3222e" />
+      <stop offset="45%" stop-color="#bd111d" />
+      <stop offset="85%" stop-color="#8f0811" />
+      <stop offset="100%" stop-color="#69040b" />
+    </linearGradient>
+
+    <linearGradient id="dupattaSheer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b47" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#d41522" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#9c0913" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="sherwaniGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cfaea1" />
+      <stop offset="45%" stop-color="#e6cbc0" />
+      <stop offset="100%" stop-color="#c29f91" />
+    </linearGradient>
+
+    
+    <linearGradient id="peacockNeck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1967a8" />
+      <stop offset="55%" stop-color="#134e85" />
+      <stop offset="100%" stop-color="#1e7d74" />
+    </linearGradient>
+
+    <linearGradient id="peacockTail" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c7a69" />
+      <stop offset="50%" stop-color="#5a8f63" />
+      <stop offset="100%" stop-color="#7c8754" />
+    </linearGradient>
+
+    
+    <g id="watercolorRose">
+      <circle cx="0" cy="0" r="68" fill="#e8b8be" opacity="0.45" />
+      <ellipse cx="-22" cy="-15" rx="42" ry="30" transform="rotate(-25 -22 -15)" fill="#df9ca5" opacity="0.45" />
+      <ellipse cx="25" cy="-10" rx="40" ry="28" transform="rotate(30 25 -10)" fill="#e3a7af" opacity="0.45" />
+      <ellipse cx="0" cy="24" rx="45" ry="28" fill="#d9919b" opacity="0.42" />
+      <ellipse cx="-12" cy="5" rx="28" ry="20" transform="rotate(15 -12 5)" fill="#cf7f8b" opacity="0.45" />
+      <ellipse cx="14" cy="4" rx="25" ry="18" transform="rotate(-20 14 4)" fill="#d68994" opacity="0.45" />
+      <circle cx="0" cy="0" r="15" fill="#c26b78" opacity="0.45" />
+    </g>
+
+    
+    <g id="watercolorLeaves">
+      <ellipse cx="0" cy="0" rx="48" ry="18" transform="rotate(-35)" fill="#9cb08c" opacity="0.38" />
+      <ellipse cx="35" cy="18" rx="44" ry="16" transform="rotate(20 35 18)" fill="#8fa67e" opacity="0.35" />
+      <ellipse cx="-30" cy="25" rx="40" ry="15" transform="rotate(-65 -30 25)" fill="#a8ba99" opacity="0.35" />
+    </g>
+
+    
+    <g id="chhatriUnit">
+      
+      <path d="M 225 0 L 231 52 L 219 52 Z" fill="url(#goldGrad)" />
+      <ellipse cx="225" cy="56" rx="10" ry="5" fill="url(#goldGrad)" />
+      <ellipse cx="225" cy="64" rx="14" ry="6" fill="url(#goldGrad)" />
+      <circle cx="225" cy="73" r="6" fill="url(#goldGrad)" />
+
+      
+      <path d="M 225 78
+               C 185 95, 75 135, 52 212
+               L 398 212
+               C 375 135, 265 95, 225 78 Z" fill="url(#domeGrad)" stroke="#8c8369" stroke-width="1.5" />
+
+      
+      <g stroke="#968d73" stroke-width="1.2" fill="none" opacity="0.75">
+        <path d="M 225 78 C 195 105, 110 145, 90 212" />
+        <path d="M 225 78 C 205 110, 145 150, 132 212" />
+        <path d="M 225 78 C 215 115, 182 155, 178 212" />
+        <path d="M 225 78 L 225 212" />
+        <path d="M 225 78 C 235 115, 268 155, 272 212" />
+        <path d="M 225 78 C 245 110, 305 150, 318 212" />
+        <path d="M 225 78 C 255 105, 340 145, 360 212" />
+      </g>
+
+      
+      <path d="M 48 212 Q 62 196 76 212 Q 90 196 104 212 Q 118 196 132 212 Q 146 196 160 212 Q 174 196 188 212 Q 202 196 216 212 Q 230 196 244 212 Q 258 196 272 212 Q 286 196 300 212 Q 314 196 328 212 Q 342 196 356 212 Q 370 196 384 212 Q 395 198 403 212" fill="#e8e2ce" stroke="#7d745a" stroke-width="1.3" />
+
+      
+      <rect x="42" y="212" width="366" height="10" rx="2" fill="#e5dec7" stroke="#7d745a" stroke-width="1.3" />
+      <rect x="34" y="222" width="382" height="24" fill="#d9d1b6" stroke="#7d745a" stroke-width="1.3" />
+      
+      <path d="M 42 234 Q 54 224 66 234 T 90 234 T 114 234 T 138 234 T 162 234 T 186 234 T 210 234 T 234 234 T 258 234 T 282 234 T 306 234 T 330 234 T 354 234 T 378 234 T 402 234" fill="none" stroke="#7d745a" stroke-width="1.5" />
+      <rect x="28" y="246" width="394" height="12" rx="2" fill="#ece6d3" stroke="#7d745a" stroke-width="1.3" />
+
+      
+      <path d="M 22 258 L 428 258 L 416 270 L 34 270 Z" fill="#cfc6a9" stroke="#7d745a" stroke-width="1.3" />
+      <g fill="url(#goldGrad)" stroke="#755510" stroke-width="0.8">
+        <path d="M 52 270 L 68 270 L 65 282 L 60 277 L 55 282 Z" />
+        <path d="M 88 270 L 104 270 L 101 282 L 96 277 L 91 282 Z" />
+        <path d="M 124 270 L 140 270 L 137 282 L 132 277 L 127 282 Z" />
+        <path d="M 160 270 L 176 270 L 173 282 L 168 277 L 163 282 Z" />
+        <path d="M 196 270 L 212 270 L 209 282 L 204 277 L 199 282 Z" />
+        <path d="M 232 270 L 248 270 L 245 282 L 240 277 L 235 282 Z" />
+        <path d="M 268 270 L 284 270 L 281 282 L 276 277 L 271 282 Z" />
+        <path d="M 304 270 L 320 270 L 317 282 L 312 277 L 307 282 Z" />
+        <path d="M 340 270 L 356 270 L 353 282 L 348 277 L 343 282 Z" />
+        <path d="M 376 270 L 392 270 L 389 282 L 384 277 L 379 282 Z" />
+      </g>
+
+      
+      <path d="M 65 270 L 385 270 L 385 335
+               C 365 295, 315 285, 295 315
+               C 280 295, 250 295, 238 315
+               L 212 315
+               C 200 295, 170 295, 155 315
+               C 135 285, 85 295, 65 335 Z" fill="#e4dec9" stroke="#7d745a" stroke-width="1.3" />
+
+      
+      <g fill="url(#pillarGrad)" stroke="#7d745a" stroke-width="1.3">
+        
+        <rect x="46" y="270" width="26" height="16" rx="2" />
+        <rect x="51" y="286" width="16" height="260" />
+        <ellipse cx="59" cy="365" rx="11" ry="7" />
+        
+        <rect x="212" y="270" width="26" height="16" rx="2" />
+        <rect x="217" y="286" width="16" height="260" />
+        <ellipse cx="225" cy="365" rx="11" ry="7" />
+        
+        <rect x="378" y="270" width="26" height="16" rx="2" />
+        <rect x="383" y="286" width="16" height="260" />
+        <ellipse cx="391" cy="365" rx="11" ry="7" />
+      </g>
+    </g>
+
+    
+    <g id="bananaLeaf">
+      <path d="M 0 0 C -35 -60, -45 -150, -5 -220 C 35 -150, 35 -60, 0 0 Z" fill="#6b8e55" stroke="#3f5930" stroke-width="1.5" />
+      <path d="M 0 0 L -4 -215" stroke="#a6c48a" stroke-width="2.5" fill="none" />
+      <g stroke="#4a6938" stroke-width="1" opacity="0.65">
+        <path d="M -2 -30 L -24 -45" />
+        <path d="M -2 -60 L -28 -78" />
+        <path d="M -2 -95 L -29 -115" />
+        <path d="M -3 -130 L -25 -150" />
+        <path d="M -3 -165 L -18 -182" />
+        <path d="M 0 -30 L 22 -45" />
+        <path d="M 0 -60 L 26 -78" />
+        <path d="M -1 -95 L 25 -115" />
+        <path d="M -2 -130 L 20 -150" />
+        <path d="M -3 -165 L 12 -182" />
+      </g>
+    </g>
+
+    
+    <g id="palmFrond">
+      <path d="M 0 0 Q 65 -45 145 -30" fill="none" stroke="#5c7d47" stroke-width="3" />
+      <g fill="#698c52" stroke="#3e572e" stroke-width="0.8">
+        <path d="M 15 -10 Q 25 -42 18 -65 Q 32 -40 24 -14 Z" />
+        <path d="M 35 -20 Q 48 -55 42 -80 Q 56 -52 45 -24 Z" />
+        <path d="M 58 -28 Q 74 -65 70 -90 Q 82 -60 68 -31 Z" />
+        <path d="M 82 -33 Q 100 -68 98 -92 Q 108 -62 92 -34 Z" />
+        <path d="M 106 -34 Q 124 -64 125 -85 Q 132 -58 115 -34 Z" />
+        <path d="M 126 -33 Q 142 -55 145 -72 Q 148 -50 135 -32 Z" />
+        
+        <path d="M 20 -12 Q 35 18 30 42 Q 42 15 28 -15 Z" />
+        <path d="M 42 -22 Q 60 12 58 38 Q 68 10 50 -25 Z" />
+        <path d="M 65 -29 Q 85 8 85 32 Q 92 5 74 -31 Z" />
+        <path d="M 88 -33 Q 108 2 110 24 Q 115 0 98 -34 Z" />
+        <path d="M 112 -34 Q 130 -4 134 15 Q 136 -6 120 -33 Z" />
+      </g>
+    </g>
+  </defs>
+
+  
+  
+  
+  <rect width="900" height="1600" fill="url(#parchmentBg)" />
+
+  
+  
+  
+  <g filter="url(#watercolorBlur)">
+    
+    <use href="#watercolorLeaves" transform="translate(150, 95) scale(1.4)" />
+    <use href="#watercolorLeaves" transform="translate(80, 290) rotate(55) scale(1.5)" />
+    <use href="#watercolorLeaves" transform="translate(275, 220) rotate(-15) scale(1.3)" />
+    <use href="#watercolorRose" transform="translate(65, 145) scale(1.55)" />
+    <use href="#watercolorRose" transform="translate(175, 65) scale(1.15)" />
+    <use href="#watercolorRose" transform="translate(45, 340) scale(1.35)" />
+    <use href="#watercolorRose" transform="translate(185, 285) scale(1.45)" />
+    <use href="#watercolorRose" transform="translate(260, 140) scale(1.05)" />
+
+    
+    <use href="#watercolorLeaves" transform="translate(460, 80) rotate(15) scale(1.2)" />
+    <use href="#watercolorRose" transform="translate(415, 50) scale(1.15)" />
+    <use href="#watercolorRose" transform="translate(545, 110) scale(0.95)" />
+
+    
+    <use href="#watercolorLeaves" transform="translate(755, 420) rotate(-35) scale(1.4)" />
+    <use href="#watercolorLeaves" transform="translate(615, 555) rotate(25) scale(1.3)" />
+    <use href="#watercolorLeaves" transform="translate(820, 620) rotate(65) scale(1.4)" />
+    <use href="#watercolorRose" transform="translate(845, 365) scale(1.25)" />
+    <use href="#watercolorRose" transform="translate(765, 495) scale(1.2)" />
+    <use href="#watercolorRose" transform="translate(635, 515) scale(0.95)" />
+    <use href="#watercolorRose" transform="translate(865, 560) scale(1.3)" />
+    <use href="#watercolorRose" transform="translate(745, 675) scale(1.1)" />
+  </g>
+
+  
+  <rect width="900" height="1600" fill="url(#vignette)" />
+
+  
+  
+  
+  
+  <use href="#chhatriUnit" transform="translate(655, 1020) scale(0.76)" />
+
+  
+  <use href="#chhatriUnit" transform="translate(395, 1135) scale(0.68)" />
+
+  
+  <use href="#chhatriUnit" transform="translate(22, 920) scale(0.98)" />
+
+  
+  
+  
+  
+  <g>
+    <path d="M 18 1420 Q 12 1210 22 1030 L 34 1030 Q 26 1210 34 1420 Z" fill="#8f8364" stroke="#59503a" stroke-width="1.2" />
+    
+    <g stroke="#59503a" stroke-width="1.2">
+      <line x1="20" y1="1060" x2="33" y2="1060" />
+      <line x1="19" y1="1095" x2="33" y2="1095" />
+      <line x1="18" y1="1130" x2="32" y2="1130" />
+      <line x1="18" y1="1165" x2="31" y2="1165" />
+      <line x1="17" y1="1200" x2="31" y2="1200" />
+      <line x1="17" y1="1235" x2="31" y2="1235" />
+      <line x1="17" y1="1270" x2="32" y2="1270" />
+      <line x1="17" y1="1305" x2="33" y2="1305" />
+    </g>
+    
+    <use href="#palmFrond" transform="translate(25, 1030) rotate(-52) scale(1.25)" />
+    <use href="#palmFrond" transform="translate(25, 1030) rotate(-18) scale(1.35)" />
+    <use href="#palmFrond" transform="translate(25, 1030) rotate(14) scale(1.2)" />
+    <use href="#palmFrond" transform="translate(25, 1030) rotate(48) scale(1.05)" />
+    <use href="#palmFrond" transform="translate(25, 1030) scale(-1.1, 1.1) rotate(-25)" />
+  </g>
+
+  
+  <g id="leftPeacock">
+    
+    <path d="M 162 1142 C 115 1195, 65 1280, 36 1378 C 68 1372, 105 1315, 138 1245 C 158 1205, 175 1170, 182 1150 Z" fill="url(#peacockTail)" stroke="#2c473b" stroke-width="1.2" />
+    
+    <g stroke="#d4af37" stroke-width="0.9" fill="none" opacity="0.8">
+      <path d="M 165 1150 Q 112 1240 50 1365" />
+      <path d="M 170 1152 Q 124 1245 72 1350" />
+      <path d="M 175 1154 Q 136 1235 95 1320" />
+      <path d="M 160 1148 Q 100 1225 44 1340" />
+    </g>
+    
+    <g>
+      <g transform="translate(132, 1205) rotate(25)">
+        <ellipse cx="0" cy="0" rx="7" ry="10" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="4.5" ry="6.5" fill="#1e827a" />
+        <circle cx="0" cy="2" r="2.8" fill="#102b5c" />
+      </g>
+      <g transform="translate(110, 1242) rotate(25)">
+        <ellipse cx="0" cy="0" rx="7.5" ry="10.5" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="5" ry="7" fill="#1e827a" />
+        <circle cx="0" cy="2" r="3" fill="#102b5c" />
+      </g>
+      <g transform="translate(92, 1282) rotate(25)">
+        <ellipse cx="0" cy="0" rx="8" ry="11" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="5.2" ry="7.2" fill="#1e827a" />
+        <circle cx="0" cy="2" r="3.2" fill="#102b5c" />
+      </g>
+      <g transform="translate(72, 1322) rotate(25)">
+        <ellipse cx="0" cy="0" rx="8" ry="11" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="5.2" ry="7.2" fill="#1e827a" />
+        <circle cx="0" cy="2" r="3.2" fill="#102b5c" />
+      </g>
+      <g transform="translate(55, 1356) rotate(25)">
+        <ellipse cx="0" cy="0" rx="7.5" ry="10" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="4.8" ry="6.5" fill="#1e827a" />
+        <circle cx="0" cy="2" r="2.8" fill="#102b5c" />
+      </g>
+      <g transform="translate(115, 1272) rotate(25)">
+        <ellipse cx="0" cy="0" rx="7" ry="10" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="4.5" ry="6.5" fill="#1e827a" />
+        <circle cx="0" cy="2" r="2.8" fill="#102b5c" />
+      </g>
+      <g transform="translate(94, 1312) rotate(25)">
+        <ellipse cx="0" cy="0" rx="7.5" ry="10.5" fill="#c99e32" />
+        <ellipse cx="0" cy="1" rx="4.8" ry="6.8" fill="#1e827a" />
+        <circle cx="0" cy="2" r="3" fill="#102b5c" />
+      </g>
+    </g>
+
+    
+    <path d="M 164 1142 C 185 1126, 212 1126, 224 1142 C 210 1156, 182 1158, 164 1142 Z" fill="#dfd7c2" stroke="#4a4231" stroke-width="1.1" />
+    <path d="M 174 1142 Q 182 1134 190 1142 Q 198 1134 206 1142 Q 212 1136 218 1142" fill="none" stroke="#594a36" stroke-width="1.2" />
+
+    
+    <path d="M 206 1146 C 218 1145, 228 1134, 229 1116 C 230 1102, 226 1090, 234 1086 C 240 1083, 246 1087, 246 1092 C 242 1095, 239 1098, 240 1112 C 241 1130, 232 1148, 212 1150 Z" fill="url(#peacockNeck)" stroke="#0d2c4d" stroke-width="1" />
+    
+    <polygon points="246,1089 255,1092 246,1094" fill="#d9cbb0" />
+    <circle cx="239" cy="1089" r="2.2" fill="#ffffff" />
+    <circle cx="239.5" cy="1089" r="1.1" fill="#111111" />
+    
+    <g stroke="#1967a8" stroke-width="1">
+      <line x1="234" y1="1086" x2="228" y2="1076" />
+      <line x1="236" y1="1085" x2="233" y2="1075" />
+      <line x1="238" y1="1085" x2="238" y2="1075" />
+    </g>
+    <circle cx="228" cy="1076" r="1.5" fill="#2a9d8f" />
+    <circle cx="233" cy="1075" r="1.5" fill="#2a9d8f" />
+    <circle cx="238" cy="1075" r="1.5" fill="#2a9d8f" />
+    
+    <path d="M 212 1148 L 210 1166 M 218 1148 L 218 1166" stroke="#7a6c52" stroke-width="1.5" />
+  </g>
+
+  
+  <g>
+    
+    <use href="#bananaLeaf" transform="translate(345, 1605) rotate(-32) scale(1.05)" />
+    <use href="#bananaLeaf" transform="translate(365, 1605) rotate(12) scale(1.15)" />
+    <use href="#bananaLeaf" transform="translate(380, 1605) rotate(42) scale(0.95)" />
+
+    
+    <g transform="translate(125, 1515)">
+      <use href="#palmFrond" transform="rotate(-145) scale(1.15)" />
+      <use href="#palmFrond" transform="rotate(-110) scale(1.2)" />
+      <use href="#palmFrond" transform="rotate(-65) scale(1.25)" />
+      <use href="#palmFrond" transform="rotate(-25) scale(1.2)" />
+      <use href="#palmFrond" transform="rotate(15) scale(1.1)" />
+    </g>
+
+    
+    <g transform="translate(128, 1368)">
+      
+      <path d="M -8 12 C -26 18, -32 36, -18 44 C -8 48, -4 38, -10 34" fill="none" stroke="#6e5a47" stroke-width="3" stroke-linecap="round" />
+      
+      <ellipse cx="0" cy="6" rx="10" ry="14" transform="rotate(15)" fill="#8c755e" stroke="#4f4032" stroke-width="1" />
+      
+      <circle cx="7" cy="-9" r="8" fill="#8c755e" stroke="#4f4032" stroke-width="1" />
+      <circle cx="11" cy="-8" r="5" fill="#cbb69e" />
+      <circle cx="12" cy="-9" r="1.2" fill="#222" />
+      
+      <path d="M 5 0 L 14 10" stroke="#6e5a47" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M -2 16 L 6 26" stroke="#6e5a47" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  
+  <g>
+    
+    <path d="M 885 1600 Q 878 1440 886 1310 L 896 1310 Q 890 1440 898 1600 Z" fill="#8f8364" stroke="#59503a" stroke-width="1.2" />
+    <g transform="translate(888, 1315)">
+      <use href="#palmFrond" transform="rotate(-155) scale(1.25)" />
+      <use href="#palmFrond" transform="rotate(-125) scale(1.2)" />
+      <use href="#palmFrond" transform="rotate(-90) scale(1.1)" />
+      <use href="#palmFrond" transform="scale(-1.2, 1.2) rotate(15)" />
+      <use href="#palmFrond" transform="scale(-1.15, 1.15) rotate(-18)" />
+    </g>
+    <g transform="translate(835, 1525)">
+      <use href="#palmFrond" transform="rotate(-140) scale(1.0)" />
+      <use href="#palmFrond" transform="rotate(-95) scale(1.05)" />
+      <use href="#palmFrond" transform="rotate(-45) scale(0.95)" />
+    </g>
+  </g>
+
+  
+  
+  
+  
+  <g id="groom">
+    
+    <path d="M 754 1418 L 760 1535 L 782 1535 L 788 1438 L 796 1535 L 818 1535 L 824 1418 Z" fill="#f7f5f0" stroke="#b8b2a6" stroke-width="1.2" />
+    
+    <path d="M 760 1518 Q 771 1522 782 1518 M 760 1526 Q 771 1530 782 1526 M 796 1518 Q 807 1522 818 1518 M 796 1526 Q 807 1530 818 1526" stroke="#b8b2a6" stroke-width="1" fill="none" />
+
+    
+    <path d="M 756 1164
+             L 736 1178
+             L 724 1315
+             L 742 1320
+             L 750 1235
+             L 744 1425
+             L 788 1428
+             L 790 1375
+             L 792 1428
+             L 836 1425
+             L 830 1235
+             L 838 1320
+             L 856 1315
+             L 844 1178
+             L 824 1164 Z" fill="url(#sherwaniGrad)" stroke="#8c695c" stroke-width="1.3" />
+
+    
+    <g stroke="#b38d7f" stroke-width="0.9" fill="none" opacity="0.55">
+      <path d="M 754 1200 Q 790 1208 826 1200" />
+      <path d="M 752 1230 Q 790 1238 828 1230" />
+      <path d="M 750 1260 Q 790 1268 830 1260" />
+      <path d="M 748 1290 Q 790 1298 832 1290" />
+      <path d="M 746 1320 Q 790 1328 834 1320" />
+      <path d="M 745 1350 Q 790 1358 835 1350" />
+      <path d="M 745 1380 Q 790 1388 835 1380" />
+      <line x1="790" y1="1165" x2="790" y2="1375" />
+    </g>
+
+    
+    <rect x="777" y="1146" width="26" height="16" rx="3" fill="#d9b49c" />
+    <path d="M 772 1158 Q 790 1166 808 1158 L 812 1168 Q 790 1176 768 1168 Z" fill="#d9b7a9" stroke="#8c695c" stroke-width="1.2" />
+
+    
+    <ellipse cx="790" cy="1124" rx="22" ry="27" fill="#d9b49c" />
+    <path d="M 768 1126
+             C 766 1102, 776 1092, 790 1092
+             C 804 1092, 814 1102, 812 1126
+             C 810 1136, 804 1144, 790 1144
+             C 776 1144, 770 1136, 768 1126 Z" fill="#242224" />
+    
+    <path d="M 776 1106 Q 790 1098 804 1106" fill="none" stroke="#474447" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="bride">
+    
+    <path d="M 636 1185
+             L 614 1196
+             L 606 1255
+             L 628 1258
+             L 634 1222
+             L 638 1265
+             L 696 1265
+             L 700 1222
+             L 706 1258
+             L 728 1255
+             L 720 1196
+             L 698 1185
+             Q 667 1212 636 1185 Z" fill="#c4121e" stroke="#6e050c" stroke-width="1.3" />
+    
+    <path d="M 636 1185 Q 667 1212 698 1185" fill="none" stroke="#f2cf66" stroke-width="2.5" />
+    <line x1="607" y1="1252" x2="628" y2="1255" stroke="#f2cf66" stroke-width="3" />
+    <line x1="706" y1="1255" x2="727" y2="1252" stroke="#f2cf66" stroke-width="3" />
+
+    
+    <rect x="640" y="1265" width="54" height="12" fill="#e0b89e" />
+    <path d="M 610 1256 L 604 1315 L 620 1316 L 626 1258 Z" fill="#e0b89e" />
+    <path d="M 708 1258 L 714 1316 L 730 1315 L 724 1256 Z" fill="#e0b89e" />
+
+    
+    <path d="M 636 1276
+             L 698 1276
+             C 735 1375, 795 1480, 845 1568
+             Q 667 1605 489 1568
+             C 539 1480, 599 1375, 636 1276 Z" fill="url(#lehengaRed)" stroke="#5c0309" stroke-width="1.5" />
+
+    
+    <rect x="635" y="1273" width="64" height="8" rx="2" fill="url(#goldGrad)" stroke="#6e4e0c" stroke-width="0.8" />
+
+    
+    <g stroke="#e8c358" stroke-width="1.4" fill="none" opacity="0.85">
+      <path d="M 642 1281 C 605 1380, 560 1480, 524 1574" />
+      <path d="M 650 1281 C 624 1380, 592 1480, 568 1581" />
+      <path d="M 658 1281 C 644 1380, 628 1480, 616 1586" />
+      <path d="M 667 1281 L 667 1588" />
+      <path d="M 676 1281 C 690 1380, 706 1480, 718 1586" />
+      <path d="M 684 1281 C 710 1380, 742 1480, 766 1581" />
+      <path d="M 692 1281 C 729 1380, 774 1480, 810 1574" />
+    </g>
+
+    
+    <path d="M 516 1520 Q 667 1554 818 1520 L 845 1568 Q 667 1605 489 1568 Z" fill="#f2ead8" stroke="#8a6518" stroke-width="1.3" />
+    <path d="M 521 1512 Q 667 1546 813 1512 L 818 1522 Q 667 1556 516 1522 Z" fill="url(#goldGrad)" />
+    <path d="M 495 1558 Q 667 1594 839 1558 L 845 1568 Q 667 1605 489 1568 Z" fill="#b81420" stroke="#f2cf66" stroke-width="1.2" />
+
+    
+    <g fill="#c41925" stroke="#8a6518" stroke-width="0.9">
+      <circle cx="535" cy="1548" r="9" />
+      <circle cx="568" cy="1555" r="9.5" />
+      <circle cx="601" cy="1560" r="10" />
+      <circle cx="634" cy="1564" r="10" />
+      <circle cx="667" cy="1565" r="10" />
+      <circle cx="700" cy="1564" r="10" />
+      <circle cx="733" cy="1560" r="10" />
+      <circle cx="766" cy="1555" r="9.5" />
+      <circle cx="799" cy="1548" r="9" />
+    </g>
+    
+    <g fill="#f5d77f">
+      <circle cx="535" cy="1548" r="3.5" />
+      <circle cx="568" cy="1555" r="3.5" />
+      <circle cx="601" cy="1560" r="3.5" />
+      <circle cx="634" cy="1564" r="3.5" />
+      <circle cx="667" cy="1565" r="3.5" />
+      <circle cx="700" cy="1564" r="3.5" />
+      <circle cx="733" cy="1560" r="3.5" />
+      <circle cx="766" cy="1555" r="3.5" />
+      <circle cx="799" cy="1548" r="3.5" />
+    </g>
+
+    
+    <path d="M 538 1475 Q 667 1506 796 1475" fill="none" stroke="#f2cf66" stroke-width="2.5" stroke-dasharray="12 6" />
+    <g fill="#f5e6c4" stroke="#d49e2a" stroke-width="1">
+      <circle cx="562" cy="1495" r="8" />
+      <circle cx="598" cy="1503" r="8.5" />
+      <circle cx="633" cy="1508" r="9" />
+      <circle cx="667" cy="1510" r="9" />
+      <circle cx="701" cy="1508" r="9" />
+      <circle cx="736" cy="1503" r="8.5" />
+      <circle cx="772" cy="1495" r="8" />
+    </g>
+
+    
+    <path d="M 632 1185
+             C 618 1245, 628 1335, 665 1410
+             C 705 1485, 765 1515, 815 1525
+             L 775 1415
+             C 735 1330, 695 1255, 662 1192 Z" fill="url(#dupattaSheer)" stroke="#f2cf66" stroke-width="1.3" />
+
+    
+    <g fill="#ffffff" opacity="0.65">
+      <circle cx="645" cy="1275" r="2.2" />
+      <circle cx="672" cy="1310" r="3" />
+      <circle cx="655" cy="1345" r="2.5" />
+      <circle cx="695" cy="1365" r="3.2" />
+      <circle cx="680" cy="1405" r="2.5" />
+      <circle cx="725" cy="1420" r="3" />
+      <circle cx="755" cy="1465" r="2.8" />
+    </g>
+
+    
+    <rect x="658" y="1165" width="18" height="22" fill="#e0b89e" />
+    <path d="M 667 1114
+             C 644 1114, 636 1132, 640 1156
+             C 643 1172, 634 1188, 638 1206
+             C 642 1222, 636 1238, 646 1250
+             C 656 1260, 678 1260, 688 1250
+             C 698 1238, 692 1222, 696 1206
+             C 700 1188, 691 1172, 694 1156
+             C 698 1132, 690 1114, 667 1114 Z" fill="#1b1a1d" />
+
+    
+    <path d="M 656 1172 Q 648 1192 656 1212 Q 648 1230 658 1246 M 678 1172 Q 686 1192 678 1212 Q 686 1230 676 1246" fill="none" stroke="#3b3940" stroke-width="2" stroke-linecap="round" />
+
+    
+    <g transform="translate(667, 1158)">
+      <path d="M -25 -4 Q 0 6 25 -4" fill="none" stroke="#5c8a47" stroke-width="3" />
+      <circle cx="-22" cy="-3" r="5" fill="#f7a8b8" />
+      <circle cx="-11" cy="0" r="5.5" fill="#fff5f7" />
+      <circle cx="0" cy="2" r="6" fill="#f27993" />
+      <circle cx="11" cy="0" r="5.5" fill="#fff5f7" />
+      <circle cx="22" cy="-3" r="5" fill="#f7a8b8" />
+    </g>
+  </g>
+
+  
+  <g transform="translate(465, 1485) scale(0.75)">
+    <path d="M 95 75 C 60 100, 25 135, 5 175 L 45 175 C 65 140, 88 110, 108 82 Z" fill="url(#peacockTail)" stroke="#2c473b" stroke-width="1.2" />
+    <g>
+      <circle cx="65" cy="115" r="5" fill="#c99e32" />
+      <circle cx="65" cy="115" r="2.5" fill="#102b5c" />
+      <circle cx="48" cy="138" r="5.5" fill="#c99e32" />
+      <circle cx="48" cy="138" r="2.8" fill="#102b5c" />
+      <circle cx="32" cy="160" r="5.5" fill="#c99e32" />
+      <circle cx="32" cy="160" r="2.8" fill="#102b5c" />
+    </g>
+    <path d="M 95 75 C 110 62, 132 62, 142 75 C 130 86, 110 86, 95 75 Z" fill="#dfd7c2" stroke="#4a4231" stroke-width="1.2" />
+    <path d="M 128 78 C 138 76, 146 66, 146 50 C 146 38, 143 28, 150 24 C 155 22, 160 25, 160 30 C 156 32, 154 36, 155 48 C 156 64, 148 78, 132 80 Z" fill="url(#peacockNeck)" />
+    <polygon points="160,27 168,30 160,32" fill="#d9cbb0" />
+    <circle cx="154" cy="27" r="2" fill="#ffffff" />
+  </g>
+</svg>
